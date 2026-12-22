@@ -1,0 +1,19 @@
+{
+  "version": "0.5.0",
+  "published": "2026-12-22",
+  "notes": "- New: Wirey for Windows, with the same functions as the Mac app.\n- New: Wirey tells you when there is an update and installs it. Tunnels that were on come back by themselves.\n- Mac: a normal installer. The Terminal is no longer needed.\n- Several tunnels to one company now use the fastest DNS server for its names.\n",
+  "macos": {
+    "version": "0.5.0",
+    "url": "https://github.com/qntn-dev/wirey-releases/releases/download/v0.5.0/Wirey-0.5.0.pkg",
+    "size": 5417776,
+    "sha256": "874033ed99c205a7a133438e832b41ecfebe19029598942289e6c1ec33033776",
+    "signature": "MEQCID7itwd6vAvXI1kcJbYBcJ9fuzYs1v9AWq1BJTNJoMHZAiASRYxeSjtfEMo9PJEUKJuqJMZavbMueAv+BlQLWGnthA=="
+  },
+  "windows": {
+    "version": "0.5.0",
+    "url": "https://github.com/qntn-dev/wirey-releases/releases/download/v0.5.0/Wirey-0.5.0-setup.exe",
+    "size": 97200700,
+    "sha256": "5f875f84338d2ce1deb9da6147a2466bdcb0e5f5c97333bdf04e4b15283bf799",
+    "signature": "MEQCIDF4FZ+rrJ4/0mMgl0qCLFl+5O6WIQdxcSUGwzP9HzApAiB8mjpBdUo8X8/ZejRnffv/73glLiybsJpVEInvmynU1Q=="
+  }
+}
